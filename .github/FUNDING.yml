@@ -1,0 +1,19 @@
+# Account-wide sponsor button.
+# This file is the default community health file for linkstar612: GitHub applies
+# it to every repository on the account that does not carry its own
+# .github/FUNDING.yml. It must live in the .github folder of this repo, and this
+# repo must stay public, or the button disappears everywhere.
+#
+# Keys below are GitHub's fixed platform list. Anything without a key goes in
+# `custom`, which holds at most four URLs. Afdian has no key, so it goes there
+# once the project page exists.
+#
+# `github:` is deliberately absent. GitHub Sponsors is not enabled on this
+# account, so the key would render a button that leads nowhere. Add it after
+# enrolling at https://github.com/sponsors.
+
+ko_fi: hgmllc
+patreon: hgmllc
+custom:
+  - "https://buy.stripe.com/14A7sM9Sa3Shf1O2yr1Nu00"
+  - "https://hgmllc.booth.pm/"
