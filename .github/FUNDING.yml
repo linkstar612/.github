@@ -8,6 +8,10 @@
 # `custom`, which holds at most four URLs. Afdian has no key, so it goes there
 # once the project page exists.
 #
+# Stripe is deliberately absent: that account is in a Restricted Businesses
+# review (PAYMENTS-STRATEGY.md section 0) and the donation framing is the subject
+# of that review. Re-add the link once it clears.
+#
 # `github:` is deliberately absent. GitHub Sponsors is not enabled on this
 # account, so the key would render a button that leads nowhere. Add it after
 # enrolling at https://github.com/sponsors.
@@ -15,5 +19,4 @@
 ko_fi: hgmllc
 patreon: hgmllc
 custom:
-  - "https://buy.stripe.com/14A7sM9Sa3Shf1O2yr1Nu00"
   - "https://hgmllc.booth.pm/"
