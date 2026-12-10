@@ -1,4 +1,8 @@
 Default community health files for [@linkstar612](https://github.com/linkstar612).
+GitHub uses each one for every public repository on this account that does not have its own.
 
-`.github/FUNDING.yml` sets the Sponsor button for every repository on this
-account that does not define its own.
+| File | What it does |
+|---|---|
+| `.github/FUNDING.yml` | The Sponsor button |
+| `SECURITY.md` | How to report a vulnerability privately |
+| `SUPPORT.md` | Where to get help |
