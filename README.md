@@ -4,6 +4,6 @@ GitHub uses each one for every public repository on this account that does not h
 | File | What it does |
 |---|---|
 | `.github/FUNDING.yml` | The Sponsor button |
-| `.github/ISSUE_TEMPLATE/` | Bug report and feature request forms, and links to the docs, the Discord and the security policy |
 | `SECURITY.md` | How to report a vulnerability privately |
-| `SUPPORT.md` | Where to get help |
+
+Project-specific issue forms and help pages live in each project's own `.github/` folder.
